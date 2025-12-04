@@ -19,9 +19,9 @@
     "phenomenon": "^1.6.0"
   },
   "devDependencies": {
-    "esbuild": "^0.13.14",
+    "esbuild": "^0.25.0",
     "glslx": "^0.2.13",
-    "next": "^12.2.4",
+    "next": "^14.2.32",
     "nextra": "2.0.0-alpha.50",
     "nextra-theme-docs": "2.0.0-alpha.53",
     "react": "^18.2.0",
